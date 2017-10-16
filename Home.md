@@ -1,5 +1,5 @@
 Welcome to the PES-L1 wiki!
-Prerequisites for understanding the material of this article are linear algebra, discrete-time signal processing, and wavelets. Orthogonal projection of a vector onto a hyperplane is the key mathematical operation used in this lecture note. Let $$\mathbf{w}_o$$ be a vector in $\mathbb{R}^{K}$. The orthogonal projection $\mathbf{w}_{\mathrm{p}o}$ of $\mathbf{w}_o$ onto the hyperplane $h = \mathbf{a}^{T}\mathbf{w} = \sum_{n=1}^{K}\mathbf{a}[n]\mathbf{w}[n]$ is given by
+Prerequisites for understanding the material of this article are linear algebra, discrete-time signal processing, and wavelets. Orthogonal projection of a vector onto a hyperplane is the key mathematical operation used in this lecture note. Let $\mathbf{w}_o$ be a vector in $\mathbb{R}^{K}$. The orthogonal projection $\mathbf{w}_{\mathrm{p}o}$ of $\mathbf{w}_o$ onto the hyperplane $h = \mathbf{a}^{T}\mathbf{w} = \sum_{n=1}^{K}\mathbf{a}[n]\mathbf{w}[n]$ is given by
 \begin{equation}
 \mathbf{w}_{\mathrm{p}o}[n] = \mathbf{w}_{o}[n] + \frac{h - \sum_{n=1}^{K}\mathbf{a}[n]\mathbf{w}_{o}[n]}{\|\mathbf{a}\|_{2}^{2}}\mathbf{a}[n] \quad n = 1, 2, \dots, K,
 \label{eq:scope}
